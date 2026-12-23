@@ -1,0 +1,800 @@
+/* =========================================================
+   AURA ∞ — Design System & Theme Engine (Light & Dark Mode)
+   Follows Strict User Color Specifications
+   ========================================================= */
+
+/* =========================================================
+   DARK THEME (Default)
+   Main background: #111114
+   Sidebar: #18181B
+   Main text: #F4F4F5
+   Secondary text: #A1A1AA
+   Borders: #303036
+   Accent: #A78BFA
+   Message surfaces: #1C1C22
+   ========================================================= */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Workspace Backgrounds */
+  --aura-bg: #111114;
+  --aura-bg-alt: #16161a;
+  --aura-sidebar-bg: #18181B;
+  --aura-surface: #1C1C22;
+  --aura-surface-elevated: #23232a;
+  --aura-surface-subtle: #16161b;
+  --aura-surface-hover: #262630;
+  --aura-surface-glass: rgba(28, 28, 34, 0.88);
+
+  /* Borders */
+  --aura-border: #303036;
+  --aura-border-subtle: rgba(255, 255, 255, 0.07);
+  --aura-border-strong: #42424b;
+  --aura-border-cyan: rgba(0, 240, 255, 0.35);
+  --aura-border-purple: rgba(167, 139, 250, 0.4);
+
+  /* Typography */
+  --aura-text: #F4F4F5;
+  --aura-text-secondary: #A1A1AA;
+  --aura-text-muted: #71717A;
+  --aura-text-tertiary: #52525B;
+
+  /* Accents */
+  --aura-accent: #A78BFA;
+  --aura-accent-hover: #C4B5FD;
+  --aura-accent-glow: rgba(167, 139, 250, 0.25);
+  --aura-cyan: #00f0ff;
+  --aura-cyan-glow: rgba(0, 240, 255, 0.25);
+  --aura-purple: #A78BFA;
+  --aura-purple-glow: rgba(167, 139, 250, 0.25);
+
+  /* Message Surfaces */
+  --aura-user-bubble-bg: #1C1C22;
+  --aura-user-bubble-border: #303036;
+  --aura-user-bubble-text: #F4F4F5;
+  --aura-assistant-bg: transparent;
+  --aura-assistant-border: transparent;
+
+  /* Composer Dock */
+  --aura-composer-bg: #18181C;
+  --aura-composer-border: #303036;
+  --aura-composer-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  --aura-composer-fade: linear-gradient(180deg, rgba(17, 17, 20, 0) 0%, #111114 35%);
+
+  /* Code Blocks */
+  --code-bg: #15151A;
+  --code-head: #1A1A22;
+  --code-border: #303036;
+  --code-text: #E2E8F0;
+
+  /* Tables */
+  --table-bg: #15151A;
+  --table-head-bg: #1A1A22;
+  --table-border: #303036;
+  --table-text: #F4F4F5;
+  --table-text-muted: #A1A1AA;
+  --table-hover: #1E1E26;
+
+  /* Status Colors */
+  --aura-success: #10b981;
+  --aura-success-soft: rgba(16, 185, 129, 0.15);
+  --aura-warning: #f59e0b;
+  --aura-danger: #ef4444;
+
+  /* Signature Gradients */
+  --aura-gradient-primary: linear-gradient(135deg, #00d2ff 0%, #6366f1 50%, #a855f7 100%);
+  --aura-gradient-cyan-purple: linear-gradient(90deg, #00f0ff 0%, #a855f7 100%);
+
+  /* Shadows */
+  --aura-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --aura-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --aura-shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.6);
+
+  /* Radius & Fonts */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+  --font-sans: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Compatibility Aliases */
+  --surface: var(--aura-surface);
+  --surface-2: var(--aura-surface-subtle);
+  --surface-3: var(--aura-surface-hover);
+  --border: var(--aura-border);
+  --border-strong: var(--aura-border-strong);
+  --text: var(--aura-text);
+  --text-2: var(--aura-text-secondary);
+  --muted: var(--aura-text-muted);
+  --primary: var(--aura-accent);
+}
+
+/* =========================================================
+   LIGHT THEME
+   Main background: #FAFAFA (or #FFFFFF)
+   Sidebar: #F4F4F5
+   Main text: #18181B
+   Secondary text: #71717A
+   Borders: #E4E4E7
+   Accent: #6558D9
+   Message surfaces: clean white and soft neutral gray
+   ========================================================= */
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Workspace Backgrounds */
+  --aura-bg: #FAFAFA;
+  --aura-bg-alt: #FFFFFF;
+  --aura-sidebar-bg: #F4F4F5;
+  --aura-surface: #FFFFFF;
+  --aura-surface-elevated: #FFFFFF;
+  --aura-surface-subtle: #F4F4F5;
+  --aura-surface-hover: #ECECEE;
+  --aura-surface-glass: rgba(255, 255, 255, 0.92);
+
+  /* Borders */
+  --aura-border: #E4E4E7;
+  --aura-border-subtle: #EEEEF2;
+  --aura-border-strong: #D4D4D8;
+  --aura-border-cyan: rgba(0, 168, 185, 0.35);
+  --aura-border-purple: rgba(101, 88, 217, 0.35);
+
+  /* Typography */
+  --aura-text: #18181B;
+  --aura-text-secondary: #71717A;
+  --aura-text-muted: #8E8E93;
+  --aura-text-tertiary: #A1A1AA;
+
+  /* Accents */
+  --aura-accent: #6558D9;
+  --aura-accent-hover: #5345CA;
+  --aura-accent-glow: rgba(101, 88, 217, 0.2);
+  --aura-cyan: #0284c7;
+  --aura-cyan-glow: rgba(2, 132, 199, 0.2);
+  --aura-purple: #6558D9;
+  --aura-purple-glow: rgba(101, 88, 217, 0.2);
+
+  /* Message Surfaces */
+  --aura-user-bubble-bg: #F4F4F5;
+  --aura-user-bubble-border: #E4E4E7;
+  --aura-user-bubble-text: #18181B;
+  --aura-assistant-bg: transparent;
+  --aura-assistant-border: transparent;
+
+  /* Composer Dock */
+  --aura-composer-bg: #FFFFFF;
+  --aura-composer-border: #E4E4E7;
+  --aura-composer-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  --aura-composer-fade: linear-gradient(180deg, rgba(250, 250, 250, 0) 0%, #FAFAFA 35%);
+
+  /* Code Blocks */
+  --code-bg: #F4F4F6;
+  --code-head: #EBECEF;
+  --code-border: #E4E4E7;
+  --code-text: #18181B;
+
+  /* Tables */
+  --table-bg: #FFFFFF;
+  --table-head-bg: #F4F4F5;
+  --table-border: #E4E4E7;
+  --table-text: #18181B;
+  --table-text-muted: #71717A;
+  --table-hover: #F8F8FA;
+
+  /* Status Colors */
+  --aura-success: #059669;
+  --aura-success-soft: rgba(5, 150, 105, 0.12);
+  --aura-warning: #d97706;
+  --aura-danger: #dc2626;
+
+  /* Signature Gradients */
+  --aura-gradient-primary: linear-gradient(135deg, #0284c7 0%, #6366f1 50%, #6558D9 100%);
+  --aura-gradient-cyan-purple: linear-gradient(90deg, #0284c7 0%, #6558D9 100%);
+
+  /* Shadows */
+  --aura-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --aura-shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --aura-shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.12);
+
+  /* Compatibility Aliases */
+  --surface: var(--aura-surface);
+  --surface-2: var(--aura-surface-subtle);
+  --surface-3: var(--aura-surface-hover);
+  --border: var(--aura-border);
+  --border-strong: var(--aura-border-strong);
+  --text: var(--aura-text);
+  --text-2: var(--aura-text-secondary);
+  --muted: var(--aura-text-muted);
+  --primary: var(--aura-accent);
+}
+
+/* Smooth Theme Transitions */
+html,
+body,
+.stitch-chat-workspace-root,
+.stitch-chat-shell,
+.stitch-desktop-sidebar,
+.stitch-main-conversation-panel,
+.stitch-chat-header-root,
+.stitch-composer-card,
+.assistant-bubble-wrapper,
+.user-bubble-card,
+.thought-trace-accordion,
+.stitch-code-window,
+.stitch-state-table {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* =========================================================
+   PROTECT APPROVED LANDING PAGE
+   Keep landing page cybernetic void palette strictly undisturbed
+   ========================================================= */
+.stitch-landing-root {
+  background-color: #08090f !important;
+  color: #ffffff !important;
+}
+
+/* =========================================================
+   Base Reset
+   ========================================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: var(--font-sans);
+  background-color: var(--aura-bg);
+  color: var(--aura-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  color: inherit;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =========================================================
+   Theme Toggle Switcher Component
+   ========================================================= */
+.aura-theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  color: var(--aura-text-secondary);
+  background: transparent;
+  border: 1px solid transparent;
+  transition: all 0.18s ease;
+  flex-shrink: 0;
+}
+
+.aura-theme-toggle-btn:hover {
+  background: var(--aura-surface-hover);
+  color: var(--aura-text);
+  border-color: var(--aura-border);
+}
+
+.theme-toggle-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.aura-theme-toggle-btn:hover .theme-toggle-icon-wrap {
+  transform: rotate(18deg);
+}
+
+.sun-icon {
+  color: #fbbf24;
+}
+
+.moon-icon {
+  color: var(--aura-accent);
+}
+
+.theme-toggle-text {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* =========================================================
+   Buttons
+   ========================================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 10px 22px;
+  border-radius: var(--radius-pill);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--aura-gradient-primary);
+  color: #ffffff;
+  box-shadow: 0 4px 18px rgba(0, 210, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px rgba(0, 210, 255, 0.35);
+  opacity: 0.97;
+}
+
+.btn-secondary,
+.btn-glass {
+  background: var(--aura-surface);
+  color: var(--aura-text);
+  border: 1px solid var(--aura-border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.btn-secondary:hover,
+.btn-glass:hover {
+  background: var(--aura-surface-hover);
+  border-color: var(--aura-border-strong);
+}
+
+.btn-sm {
+  font-size: 0.82rem;
+  padding: 7px 16px;
+}
+
+.aura-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  color: var(--aura-text-secondary);
+  background: transparent;
+  border: 1px solid transparent;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+}
+
+.aura-icon-btn:hover {
+  background: var(--aura-surface-hover);
+  color: var(--aura-text);
+  border-color: var(--aura-border);
+}
+
+.aura-icon-btn.is-active {
+  color: var(--aura-accent);
+  background: rgba(167, 139, 250, 0.12);
+  border-color: var(--aura-border-purple);
+}
+
+/* User Avatar */
+.aura-avatar-container {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.aura-avatar {
+  border-radius: 50%;
+  overflow: hidden;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  border: 1.5px solid var(--aura-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.aura-avatar-fallback {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.avatar-status-dot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--aura-bg);
+}
+
+.avatar-status-dot.status-online {
+  background: var(--aura-success);
+}
+
+/* =========================================================
+   Mobile Bottom Navigation
+   ========================================================= */
+.stitch-mobile-bottom-nav {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: var(--aura-surface-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid var(--aura-border);
+  padding: 8px 16px max(8px, env(safe-area-inset-bottom));
+}
+
+.stitch-mobile-bottom-nav .mobile-bottom-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.stitch-mobile-bottom-nav .mobile-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 12px;
+  color: var(--aura-text-muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  transition: all 0.15s ease;
+}
+
+.stitch-mobile-bottom-nav .mobile-nav-item.is-active {
+  color: var(--aura-accent);
+}
+
+.stitch-mobile-bottom-nav .mobile-nav-item.is-active .mobile-nav-icon {
+  color: var(--aura-accent);
+}
+
+@media (max-width: 768px) {
+  .stitch-mobile-bottom-nav {
+    display: block;
+  }
+}
+
+/* =========================================================
+   Modals & Dialogs (Search, Preferences, Delete)
+   ========================================================= */
+.search-backdrop,
+.dialog-backdrop,
+.aura-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(4, 5, 8, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 80px 20px 40px;
+  animation: auraFadeIn 0.2s ease;
+}
+
+.search-card,
+.archive-card,
+.dialog,
+.aura-modal-card {
+  width: 100%;
+  max-width: 560px;
+  background: var(--aura-surface);
+  border: 1px solid var(--aura-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--aura-shadow-lg);
+  overflow: hidden;
+  animation: auraScaleUp 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  color: var(--aura-text);
+}
+
+.aura-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px 14px;
+  border-bottom: 1px solid var(--aura-border);
+}
+
+.aura-modal-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.aura-modal-title-group h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--aura-text);
+}
+
+.aura-modal-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--aura-text-muted);
+}
+
+/* Theme Options in Preferences Dialog */
+.theme-options {
+  display: flex;
+  gap: 10px;
+}
+
+.theme-pill {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--aura-surface-subtle);
+  border: 1px solid var(--aura-border);
+  color: var(--aura-text-secondary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+
+.theme-pill:hover {
+  background: var(--aura-surface-hover);
+  color: var(--aura-text);
+  border-color: var(--aura-border-strong);
+}
+
+.theme-pill.is-active {
+  background: var(--aura-surface);
+  color: var(--aura-accent);
+  border-color: var(--aura-accent);
+  box-shadow: 0 0 12px var(--aura-accent-glow);
+}
+
+.engine-card,
+.privacy-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--aura-surface-subtle);
+  border: 1px solid var(--aura-border);
+  font-size: 0.84rem;
+}
+
+.engine-card-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.engine-card-left strong {
+  display: block;
+  color: var(--aura-text);
+  font-size: 0.88rem;
+}
+
+.engine-card-left span {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--aura-text-muted);
+}
+
+.engine-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--aura-success-soft);
+  color: var(--aura-success);
+}
+
+.aura-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 14px 20px;
+  border-top: 1px solid var(--aura-border);
+}
+
+/* Search Card */
+.search-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--aura-border);
+}
+
+.search-head input {
+  flex: 1;
+  font-size: 0.95rem;
+  color: var(--aura-text);
+}
+
+.search-body {
+  max-height: 380px;
+  overflow-y: auto;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.search-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.search-row:hover,
+.search-row.is-active {
+  background: var(--aura-surface-hover);
+}
+
+.search-row.is-active {
+  border: 1px solid var(--aura-border-cyan);
+}
+
+.search-row-title {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--aura-text);
+}
+
+.search-row-preview {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--aura-text-muted);
+}
+
+.search-foot {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 18px;
+  border-top: 1px solid var(--aura-border);
+  font-size: 0.72rem;
+  color: var(--aura-text-muted);
+}
+
+.search-foot kbd {
+  background: var(--aura-surface-hover);
+  border: 1px solid var(--aura-border);
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-family: var(--font-mono);
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 250;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--aura-surface);
+  border: 1px solid var(--aura-border-cyan);
+  color: var(--aura-text);
+  box-shadow: var(--aura-shadow-md);
+  font-size: 0.86rem;
+  font-weight: 500;
+  animation: auraScaleUp 0.2s ease;
+}
+
+/* Responsive Helpers */
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .mobile-only {
+    display: none !important;
+  }
+}
+
+/* Animations */
+@keyframes auraFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes auraScaleUp {
+  from { opacity: 0; transform: scale(0.97) translateY(4px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes auraPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(0.95); }
+}
+
+@keyframes auraBlink {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 1; }
+}
