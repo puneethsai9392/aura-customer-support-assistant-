@@ -1,4 +1,4 @@
-# Indigo.ai
+# Aura.ai
 
 _Enterprise Structured Ingestion Firewall_
 
